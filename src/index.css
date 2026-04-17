@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-theme-primary: #007AFF;
+  --color-theme-orange: #FF9500;
+  --color-theme-red: #FF3B30;
+  --color-theme-bg: #F2F2F7;
+  --radius-theme: 16px;
+  --shadow-theme: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+body {
+  @apply antialiased text-[#1C1C1E] bg-[#E5E7EB];
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
